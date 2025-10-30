@@ -1,0 +1,28 @@
+#%RAML 1.0
+title: avva_order_exp_api
+
+securitySchemes:
+  apisecure: !include /Securityscheme/securityScheme.raml
+securedBy:
+  - apisecure
+
+resourceTypes:
+  method : !include resoucretype/Order_resourceType.raml
+
+
+/orders:
+  type: method
+  get:
+  /{order}:
+    type: method
+    get:
+/createorder:
+  type: method
+  post:
+              
+              
+              
+          
+
+  
+              

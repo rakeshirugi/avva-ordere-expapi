@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<mule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:munit="http://www.mulesoft.org/schema/mule/munit" xmlns:munit-tools="http://www.mulesoft.org/schema/mule/munit-tools"
+	xmlns="http://www.mulesoft.org/schema/mule/core" xmlns:doc="http://www.mulesoft.org/schema/mule/documentation"
+	xsi:schemaLocation="
+		http://www.mulesoft.org/schema/mule/core http://www.mulesoft.org/schema/mule/core/current/mule.xsd
+		http://www.mulesoft.org/schema/mule/munit http://www.mulesoft.org/schema/mule/munit/current/mule-munit.xsd
+		http://www.mulesoft.org/schema/mule/munit-tools  http://www.mulesoft.org/schema/mule/munit-tools/current/mule-munit-tools.xsd">
+	<munit:config name="implementationflow-test-suite.xml" />
+	<munit:test name="implementationflow-test-suite-implementationflowFlowTest" doc:id="649e5f14-58d7-40fc-8051-e03540940e23" description="Test">
+		<munit:behavior >
+			<munit-tools:mock-when doc:name="Mock when" doc:id="9c26d3f0-2201-4bbe-a3ec-19583e3103a0" processor="http:request">
+				<munit-tools:with-attributes >
+					<munit-tools:with-attribute whereValue="Request" attributeName="doc:name" />
+				</munit-tools:with-attributes>
+				<munit-tools:then-return >
+					<munit-tools:payload value='#[[&#10;  {&#10;    "id": 5965,&#10;    "parent_id": 0,&#10;    "status": "processing",&#10;    "currency": "INR",&#10;    "version": "9.0.0",&#10;    "prices_include_tax": false,&#10;    "date_created": "2025-05-13T06:27:14",&#10;    "date_modified": "2025-05-13T06:27:14",&#10;    "discount_total": "0.00",&#10;    "discount_tax": "0.00",&#10;    "shipping_total": "40.00",&#10;    "shipping_tax": "0.00",&#10;    "cart_tax": "0.00",&#10;    "total": "300.00",&#10;    "total_tax": "0.00",&#10;    "customer_id": 12,&#10;    "order_key": "wc_order_TjqX2V80jUXhM",&#10;    "billing": {&#10;      "first_name": "rakesh",&#10;      "last_name": "r",&#10;      "company": "",&#10;      "address_1": "32 g floor",&#10;      "address_2": "2nd cross",&#10;      "city": "bangalore",&#10;      "state": "KA",&#10;      "postcode": "560040",&#10;      "country": "IN",&#10;      "email": "rakeshirugi@gmail.com",&#10;      "phone": "9964336487"&#10;    },&#10;    "shipping": {&#10;      "first_name": "rakesh",&#10;      "last_name": "r",&#10;      "company": "",&#10;      "address_1": "32",&#10;      "address_2": "",&#10;      "city": "bangalore",&#10;      "state": "KA",&#10;      "postcode": "560040",&#10;      "country": "IN",&#10;      "phone": ""&#10;    },&#10;    "payment_method": "cod",&#10;    "payment_method_title": "Cash on delivery",&#10;    "transaction_id": "",&#10;    "customer_ip_address": "169.224.170.247",&#10;    "customer_user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36",&#10;    "created_via": "checkout",&#10;    "customer_note": "",&#10;    "date_completed": null,&#10;    "date_paid": null,&#10;    "cart_hash": "ae504d4450f013bd999007b4b26a17d6",&#10;    "number": "5965",&#10;    "meta_data": [&#10;      {&#10;        "id": 9031,&#10;        "key": "is_vat_exempt",&#10;        "value": "no"&#10;      },&#10;      {&#10;        "id": 9032,&#10;        "key": "_wcf_flow_id",&#10;        "value": "5633"&#10;      },&#10;      {&#10;        "id": 9033,&#10;        "key": "_wcf_checkout_id",&#10;        "value": "5634"&#10;      },&#10;      {&#10;        "id": 9034,&#10;        "key": "_wc_order_attribution_source_type",&#10;        "value": "typein"&#10;      },&#10;      {&#10;        "id": 9035,&#10;        "key": "_wc_order_attribution_utm_source",&#10;        "value": "(direct)"&#10;      },&#10;      {&#10;        "id": 9036,&#10;        "key": "_wc_order_attribution_session_entry",&#10;        "value": "https://theavva.com/"&#10;      },&#10;      {&#10;        "id": 9037,&#10;        "key": "_wc_order_attribution_session_start_time",&#10;        "value": "2025-05-13 05:55:35"&#10;      },&#10;      {&#10;        "id": 9038,&#10;        "key": "_wc_order_attribution_session_pages",&#10;        "value": "3"&#10;      },&#10;      {&#10;        "id": 9039,&#10;        "key": "_wc_order_attribution_session_count",&#10;        "value": "1"&#10;      },&#10;      {&#10;        "id": 9040,&#10;        "key": "_wc_order_attribution_user_agent",&#10;        "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36"&#10;      },&#10;      {&#10;        "id": 9041,&#10;        "key": "_wc_order_attribution_device_type",&#10;        "value": "Desktop"&#10;      },&#10;      {&#10;        "id": 9042,&#10;        "key": "_gla_tracked",&#10;        "value": "1"&#10;      }&#10;    ],&#10;    "line_items": [&#10;      {&#10;        "id": 269,&#10;        "name": "KHADAK | BHAJRA (SAJJE) ROTI I Ready to eat (Pack of 2-20 Piece Each Box)",&#10;        "product_id": 5602,&#10;        "variation_id": 0,&#10;        "quantity": 1,&#10;        "tax_class": "",&#10;        "subtotal": "260.00",&#10;        "subtotal_tax": "0.00",&#10;        "total": "260.00",&#10;        "total_tax": "0.00",&#10;        "taxes": [&#10;          &#10;        ],&#10;        "meta_data": [&#10;          &#10;        ],&#10;        "sku": "",&#10;        "price": 260,&#10;        "image": {&#10;          "id": "5600",&#10;          "src": "https://theavva.com/wp-content/uploads/2023/06/WhatsApp-Image-2023-06-04-at-3.35.59-PM-2-e1686232954449.jpeg"&#10;        },&#10;        "parent_name": null&#10;      }&#10;    ],&#10;    "tax_lines": [&#10;      &#10;    ],&#10;    "shipping_lines": [&#10;      {&#10;        "id": 270,&#10;        "method_title": "Flat rate",&#10;        "method_id": "flat_rate",&#10;        "instance_id": "3",&#10;        "total": "40.00",&#10;        "total_tax": "0.00",&#10;        "taxes": [&#10;          &#10;        ],&#10;        "meta_data": [&#10;          {&#10;            "id": 2263,&#10;            "key": "Items",&#10;            "value": "KHADAK | BHAJRA (SAJJE) ROTI I Ready to eat (Pack of 2-20 Piece Each Box) &amp;times; 1",&#10;            "display_key": "Items",&#10;            "display_value": "KHADAK | BHAJRA (SAJJE) ROTI I Ready to eat (Pack of 2-20 Piece Each Box) &amp;times; 1"&#10;          }&#10;        ]&#10;      }&#10;    ],&#10;    "fee_lines": [&#10;      &#10;    ],&#10;    "coupon_lines": [&#10;      &#10;    ],&#10;    "refunds": [&#10;      &#10;    ],&#10;    "payment_url": "https://theavva.com/checkout/order-pay/5965/?pay_for_order=true&amp;key=wc_order_TjqX2V80jUXhM",&#10;    "is_editable": false,&#10;    "needs_payment": false,&#10;    "needs_processing": true,&#10;    "date_created_gmt": "2025-05-13T06:27:14",&#10;    "date_modified_gmt": "2025-05-13T06:27:14",&#10;    "date_completed_gmt": null,&#10;    "date_paid_gmt": null,&#10;    "currency_symbol": "₹",&#10;    "_links": {&#10;      "self": [&#10;        {&#10;          "href": "https://theavva.com/wp-json/wc/v3/orders/5965",&#10;          "targetHints": {&#10;            "allow": [&#10;              "GET",&#10;              "POST",&#10;              "PUT",&#10;              "PATCH",&#10;              "DELETE"&#10;            ]&#10;          }&#10;        }&#10;      ],&#10;      "collection": [&#10;        {&#10;          "href": "https://theavva.com/wp-json/wc/v3/orders"&#10;        }&#10;      ],&#10;      "customer": [&#10;        {&#10;          "href": "https://theavva.com/wp-json/wc/v3/customers/12"&#10;        }&#10;      ]&#10;    }&#10;  }&#10;]]' />
+				</munit-tools:then-return>
+			</munit-tools:mock-when>
+		</munit:behavior>
+		<munit:execution >
+			<munit:set-event doc:name="Set Event" doc:id="79a7a0b8-4584-42c4-8d6f-7d477b935479" />
+			<flow-ref doc:name="Flow-ref to implementationflowFlow" doc:id="e229c36e-fd9d-4de4-8bde-015f300ba1a5" name="implementationflowFlow"/>
+		</munit:execution>
+		<munit:validation >
+			<munit-tools:assert doc:name="Assert expression" doc:id="53c284ba-32c7-4c15-9909-156c3cfc0745" />
+		</munit:validation>
+	</munit:test>
+	<munit:test name="implementationflow-test-suite-implementationflowFlowTest1" doc:id="fc9b0f6e-8f5b-4779-9d04-54338493afd9" description="Test">
+		<munit:behavior >
+			<munit-tools:mock-when doc:name="Mock when" doc:id="7a0d11ec-28e4-411c-8cba-6da1d926bc58" processor="http:request">
+				<munit-tools:with-attributes >
+					<munit-tools:with-attribute whereValue="Request" attributeName="doc:name" />
+				</munit-tools:with-attributes>
+				<munit-tools:then-return >
+					<munit-tools:error typeId="HTTP:CONNECTIVITY" />
+				</munit-tools:then-return>
+			</munit-tools:mock-when>
+		</munit:behavior>
+		<munit:execution >
+			<munit:set-event doc:name="Set Event" doc:id="4f42ade0-1c7d-4e94-9e8c-1b2a8f1a1e30" />
+			<flow-ref doc:name="Flow-ref to implementationflowFlow" doc:id="4a2f7b2a-aa95-48d4-8135-671e499c038e" name="implementationflowFlow"/>
+		</munit:execution>
+		<munit:validation >
+			<munit-tools:assert doc:name="Assert expression" doc:id="282be806-518d-45a7-ab46-d14351890906" />
+		</munit:validation>
+	</munit:test>
+
+
+</mule>

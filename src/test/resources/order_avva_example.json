@@ -1,0 +1,199 @@
+[{
+        "id": 5965,
+        "parent_id": 0,
+        "status": "processing",
+        "currency": "INR",
+        "version": "9.0.0",
+        "prices_include_tax": false,
+        "date_created": "2025-05-13T06:27:14",
+        "date_modified": "2025-05-13T06:27:14",
+        "discount_total": "0.00",
+        "discount_tax": "0.00",
+        "shipping_total": "40.00",
+        "shipping_tax": "0.00",
+        "cart_tax": "0.00",
+        "total": "300.00",
+        "total_tax": "0.00",
+        "customer_id": 12,
+        "order_key": "wc_order_TjqX2V80jUXhM",
+        "billing": {
+            "first_name": "rakesh",
+            "last_name": "r",
+            "company": "",
+            "address_1": "32 g floor",
+            "address_2": "2nd cross",
+            "city": "bangalore",
+            "state": "KA",
+            "postcode": "560040",
+            "country": "IN",
+            "email": "rakeshirugi@gmail.com",
+            "phone": "9964336487"
+        },
+        "shipping": {
+            "first_name": "rakesh",
+            "last_name": "r",
+            "company": "",
+            "address_1": "32",
+            "address_2": "",
+            "city": "bangalore",
+            "state": "KA",
+            "postcode": "560040",
+            "country": "IN",
+            "phone": ""
+        },
+        "payment_method": "cod",
+        "payment_method_title": "Cash on delivery",
+        "transaction_id": "",
+        "customer_ip_address": "169.224.170.247",
+        "customer_user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36",
+        "created_via": "checkout",
+        "customer_note": "",
+        "date_completed": null,
+        "date_paid": null,
+        "cart_hash": "ae504d4450f013bd999007b4b26a17d6",
+        "number": "5965",
+        "meta_data": [
+            {
+                "id": 9031,
+                "key": "is_vat_exempt",
+                "value": "no"
+            },
+            {
+                "id": 9032,
+                "key": "_wcf_flow_id",
+                "value": "5633"
+            },
+            {
+                "id": 9033,
+                "key": "_wcf_checkout_id",
+                "value": "5634"
+            },
+            {
+                "id": 9034,
+                "key": "_wc_order_attribution_source_type",
+                "value": "typein"
+            },
+            {
+                "id": 9035,
+                "key": "_wc_order_attribution_utm_source",
+                "value": "(direct)"
+            },
+            {
+                "id": 9036,
+                "key": "_wc_order_attribution_session_entry",
+                "value": "https://theavva.com/"
+            },
+            {
+                "id": 9037,
+                "key": "_wc_order_attribution_session_start_time",
+                "value": "2025-05-13 05:55:35"
+            },
+            {
+                "id": 9038,
+                "key": "_wc_order_attribution_session_pages",
+                "value": "3"
+            },
+            {
+                "id": 9039,
+                "key": "_wc_order_attribution_session_count",
+                "value": "1"
+            },
+            {
+                "id": 9040,
+                "key": "_wc_order_attribution_user_agent",
+                "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36"
+            },
+            {
+                "id": 9041,
+                "key": "_wc_order_attribution_device_type",
+                "value": "Desktop"
+            },
+            {
+                "id": 9042,
+                "key": "_gla_tracked",
+                "value": "1"
+            }
+        ],
+        "line_items": [
+            {
+                "id": 269,
+                "name": "KHADAK | BHAJRA (SAJJE) ROTI I Ready to eat (Pack of 2-20 Piece Each Box)",
+                "product_id": 5602,
+                "variation_id": 0,
+                "quantity": 1,
+                "tax_class": "",
+                "subtotal": "260.00",
+                "subtotal_tax": "0.00",
+                "total": "260.00",
+                "total_tax": "0.00",
+                "taxes": [],
+                "meta_data": [],
+                "sku": "",
+                "price": 260,
+                "image": {
+                    "id": "5600",
+                    "src": "https://theavva.com/wp-content/uploads/2023/06/WhatsApp-Image-2023-06-04-at-3.35.59-PM-2-e1686232954449.jpeg"
+                },
+                "parent_name": null
+            }
+        ],
+        "tax_lines": [],
+        "shipping_lines": [
+            {
+                "id": 270,
+                "method_title": "Flat rate",
+                "method_id": "flat_rate",
+                "instance_id": "3",
+                "total": "40.00",
+                "total_tax": "0.00",
+                "taxes": [],
+                "meta_data": [
+                    {
+                        "id": 2263,
+                        "key": "Items",
+                        "value": "KHADAK | BHAJRA (SAJJE) ROTI I Ready to eat (Pack of 2-20 Piece Each Box) &times; 1",
+                        "display_key": "Items",
+                        "display_value": "KHADAK | BHAJRA (SAJJE) ROTI I Ready to eat (Pack of 2-20 Piece Each Box) &times; 1"
+                    }
+                ]
+            }
+        ],
+        "fee_lines": [],
+        "coupon_lines": [],
+        "refunds": [],
+        "payment_url": "https://theavva.com/checkout/order-pay/5965/?pay_for_order=true&key=wc_order_TjqX2V80jUXhM",
+        "is_editable": false,
+        "needs_payment": false,
+        "needs_processing": true,
+        "date_created_gmt": "2025-05-13T06:27:14",
+        "date_modified_gmt": "2025-05-13T06:27:14",
+        "date_completed_gmt": null,
+        "date_paid_gmt": null,
+        "currency_symbol": "₹",
+        "_links": {
+            "self": [
+                {
+                    "href": "https://theavva.com/wp-json/wc/v3/orders/5965",
+                    "targetHints": {
+                        "allow": [
+                            "GET",
+                            "POST",
+                            "PUT",
+                            "PATCH",
+                            "DELETE"
+                        ]
+                    }
+                }
+            ],
+            "collection": [
+                {
+                    "href": "https://theavva.com/wp-json/wc/v3/orders"
+                }
+            ],
+            "customer": [
+                {
+                    "href": "https://theavva.com/wp-json/wc/v3/customers/12"
+                }
+            ]
+        }
+    }]

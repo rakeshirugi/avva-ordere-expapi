@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<mule xmlns:ee="http://www.mulesoft.org/schema/mule/ee/core" xmlns="http://www.mulesoft.org/schema/mule/core"
+	xmlns:doc="http://www.mulesoft.org/schema/mule/documentation"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mulesoft.org/schema/mule/core http://www.mulesoft.org/schema/mule/core/current/mule.xsd
+http://www.mulesoft.org/schema/mule/ee/core http://www.mulesoft.org/schema/mule/ee/core/current/mule-ee.xsd">
+	<error-handler name="errorError_Handler" doc:id="7f678f44-4b31-428d-b907-dbfac74ed2fd" >
+		<on-error-continue enableNotifications="true" logException="true" doc:name="On Error Continue" doc:id="673fbf3b-68fe-4ae6-8984-0b9fa6863468" type="ANY">
+			<ee:transform doc:name="Transform Message" doc:id="f2f81d1a-0615-454f-8f73-b3f7c2249c34" >
+				<ee:message >
+					<ee:set-payload ><![CDATA[%dw 2.0
+output application/json
+---
+{
+	"msg": "the flow got a error"
+}]]></ee:set-payload>
+				</ee:message>
+			</ee:transform>
+			<logger level="INFO" doc:name="Logger" doc:id="52b5a09b-f567-40a5-b3ea-3c9f95bc0cf3" />
+		</on-error-continue>
+	</error-handler>
+</mule>

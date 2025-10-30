@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<mule xmlns:tls="http://www.mulesoft.org/schema/mule/tls" xmlns:ee="http://www.mulesoft.org/schema/mule/ee/core"
+	xmlns:http="http://www.mulesoft.org/schema/mule/http"
+	xmlns="http://www.mulesoft.org/schema/mule/core" xmlns:doc="http://www.mulesoft.org/schema/mule/documentation" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mulesoft.org/schema/mule/core http://www.mulesoft.org/schema/mule/core/current/mule.xsd
+http://www.mulesoft.org/schema/mule/http http://www.mulesoft.org/schema/mule/http/current/mule-http.xsd
+http://www.mulesoft.org/schema/mule/ee/core http://www.mulesoft.org/schema/mule/ee/core/current/mule-ee.xsd
+http://www.mulesoft.org/schema/mule/tls http://www.mulesoft.org/schema/mule/tls/current/mule-tls.xsd">
+	<http:request-config name="HTTP_Request_configuration" doc:name="HTTP Request configuration" doc:id="919ca3a6-b965-4ca5-9fd0-30be508aa09e" >
+		<http:request-connection host="localhost" port="8082" />
+	</http:request-config>
+	<configuration-properties doc:name="Configuration properties" doc:id="1c970733-7827-40d9-8216-0ac9167ab3a3" file="properties\avva_order_expapi_dev.yaml" />
+	<configuration doc:name="Configuration" doc:id="2c28d1ca-8ddd-4e2d-904e-420cf26fb8ee" defaultErrorHandler-ref="errorError_Handler" />
+	<http:request-config name="HTTP_Request_configuration1" doc:name="HTTP Request configuration" doc:id="ecc82b57-1a88-4f39-acb3-b75cac3599bb" >
+		<http:request-connection protocol="HTTPS" host="#[p('avva.host')]">
+			<tls:context >
+				<tls:trust-store password="mulesoft" path="client-truststore.jks" type="jks"/>
+			</tls:context>
+		</http:request-connection>
+	</http:request-config>
+	<flow name="implementationflowFlow" doc:id="2fb43851-3046-4f9f-8430-f835b452b08b" >
+		<logger level="INFO" doc:name="flow_strated" doc:id="a12ba79d-211c-459e-9697-599072430747" />
+		<http:request method="GET" doc:name="Request" doc:id="c552f02a-4716-4042-93c4-a10cf2d28ca6" url="#[p('avva.host')]" config-ref="HTTP_Request_configuration1">
+			<http:query-params><![CDATA[#[output application/java
+---
+{
+	"consumer_key" : "ck_c5fac9b295c10944d21d7894aff9886ee05071e3",
+	"consumer_secret" : "cs_c5c729eb1a8380a66b503a76fe2b7a52b6229312"
+}]]]></http:query-params>
+		</http:request>
+		<ee:transform doc:name="Transform Message" doc:id="82ea32ca-9f6f-4675-b64a-f9f283b81a98" >
+			<ee:message >
+				<ee:set-payload ><![CDATA[%dw 2.0
+output application/json
+---
+payload]]></ee:set-payload>
+			</ee:message>
+		</ee:transform>
+		<logger level="INFO" doc:name="Logger" doc:id="33549ebf-d1f4-4ec0-ac92-9777730142c9" />
+		<http:request method="GET" doc:name="product_order_procapi" doc:id="679e41d8-50e3-4677-94e0-858569aa7e35" url="http://localhost:8083"/>
+		
+	</flow>
+</mule>
